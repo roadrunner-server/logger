@@ -1,5 +1,11 @@
 # Changelog
 
+## 6.0.2 (2026-12-29)
+
+### 🎯 Core
+
+- 📦 **Dependencies**: Update `github.com/roadrunner-server/endure/v2` to `v2.7.3`, the Go toolchain to `go1.27.5`, and refresh test dependencies.
+
 ## [6.0.1](https://github.com/roadrunner-server/logger/compare/v6.0.0...v6.0.1) (2026-11-25)
 
 
