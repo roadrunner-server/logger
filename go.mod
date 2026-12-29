@@ -5,6 +5,6 @@ go 1.27.0
 toolchain go1.27.5
 
 require (
-	github.com/roadrunner-server/endure/v2 v2.7.2
+	github.com/roadrunner-server/endure/v2 v2.7.3
 	github.com/roadrunner-server/errors v1.6.0
 )
